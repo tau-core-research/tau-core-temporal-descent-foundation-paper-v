@@ -1,0 +1,66 @@
+\begin{thebibliography}{10}
+
+\bibitem{Minkowski1909}
+Hermann Minkowski.
+\newblock Raum und zeit.
+\newblock {\em Jahresbericht der Deutschen Mathematiker-Vereinigung}, 18:75--88, 1909.
+
+\bibitem{WheelerDeWitt1967}
+Bryce~S. DeWitt.
+\newblock Quantum theory of gravity. i. the canonical theory.
+\newblock {\em Physical Review}, 160:1113--1148, 1967.
+
+\bibitem{Rovelli2004}
+Carlo Rovelli.
+\newblock {\em Quantum Gravity}.
+\newblock Cambridge University Press, 2004.
+
+\bibitem{PageWootters1983}
+Don~N. Page and William~K. Wootters.
+\newblock Evolution without evolution: Dynamics described by stationary observables.
+\newblock {\em Physical Review D}, 27:2885--2892, 1983.
+
+\bibitem{ConnesRovelli1994}
+Alain Connes and Carlo Rovelli.
+\newblock Von neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories.
+\newblock {\em Classical and Quantum Gravity}, 11(12):2899--2917, 1994.
+
+\bibitem{HsiangQMemRepo}
+Ching-Yi Hsiang and collaborators.
+\newblock quantum\_memory\_data: Experimental data, analysis code, and figure reproduction.
+\newblock GitHub repository, 2026.
+\newblock Accessed 24 August 2026.
+
+\bibitem{ZhangNGQGData}
+Xuan Zhang, Xiao-Le Li, Jingjing Niu, Tongxing Yan, and Yuanzhen Chen.
+\newblock Dataset for engineered robustness for nonadiabatic geometric quantum gates.
+\newblock Zenodo dataset, 2025.
+
+\bibitem{GiarmatziNMNRepo}
+Christina Giarmatzi.
+\newblock {NMN}-tomo: Multi-time quantum process tomography on a superconducting qubit.
+\newblock GitHub repository, 2025.
+\newblock Accessed 24 August 2026.
+
+\bibitem{PerrierQDataSetRepo}
+Elija Perrier and collaborators.
+\newblock {QDataSet}: Quantum datasets for machine learning.
+\newblock GitHub repository, 2022.
+\newblock Accessed 24 August 2026.
+
+\bibitem{IBMOpenSciencePulse2021}
+{Qiskit Community}.
+\newblock {IBM Quantum Awards: Open Science Prize 2021}.
+\newblock GitHub repository, 2022.
+\newblock Accessed 24 August 2026.
+
+\bibitem{LiuRobustLindbladian2026}
+Yinchen Liu, James~R. Seddon, Tamara Kohler, Emilio Onorati, and Toby~S. Cubitt.
+\newblock Robust lindbladian estimation for quantum dynamics, 2026.
+
+\bibitem{LiuLindbladianData2026}
+Yinchen Liu, James~R. Seddon, Tamara Kohler, Emilio Onorati, and Toby~S. Cubitt.
+\newblock Hardware demonstration data for robust lindbladian estimation for quantum dynamics.
+\newblock Zenodo dataset, 2026.
+
+\end{thebibliography}

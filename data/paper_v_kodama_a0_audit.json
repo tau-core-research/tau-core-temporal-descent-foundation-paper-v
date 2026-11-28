@@ -1,0 +1,22 @@
+{
+  "suite": "Paper_V_Kodama_Holonomy_and_N4_D1_Audit",
+  "NATURE_LEVEL_CLOSURE": false,
+  "gate1_cai_kim_hayward_benchmark_pass": true,
+  "gate2_exterior_dK_verified": "-r*(2*H**2 + dH/dt) dt ^ dr",
+  "gate3_coordinate_invariance_verified": true,
+  "audit_N4_numbers": {
+    "H0_km_s_Mpc": 67.36,
+    "Omega_m0": 0.3153,
+    "de_sitter_coincidence_5sqrt3_48_cH0_m_s2": 1.1807599949989364e-10,
+    "actual_KH_formula_value_at_z0_m_s2": 9.01539775181563e-11,
+    "D1_canonical_fitted_a0_m_s2": 1.2e-10,
+    "clock_anomaly_scaling_factor_D1_over_KH0_sq": 1.7717102907115878,
+    "conditional_shape_values_S_z": {
+      "z_0": 1.0,
+      "z_acc_0p632": 0.938550259164996,
+      "z_1": 0.9619340713187524,
+      "z_3": 1.6428416920122078,
+      "z_5": 2.796767040413737
+    }
+  }
+}
